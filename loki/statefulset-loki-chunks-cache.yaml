@@ -6,12 +6,12 @@ metadata:
   labels:
     app.kubernetes.io/name: loki
     app.kubernetes.io/instance: loki
-    app.kubernetes.io/version: 3.7.10
+    app.kubernetes.io/version: 3.7.11
     app.kubernetes.io/component: memcached-chunks-cache
     name: memcached-chunks-cache
   namespace: loki
   annotations:
-    noa.re/manifest-id: 5905cf31e6b41ee8
+    noa.re/manifest-id: 3480284365ad463c
 spec:
   podManagementPolicy: Parallel
   replicas: 1

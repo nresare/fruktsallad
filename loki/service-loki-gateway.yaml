@@ -7,11 +7,11 @@ metadata:
   labels:
     app.kubernetes.io/name: loki
     app.kubernetes.io/instance: loki
-    app.kubernetes.io/version: 3.7.10
+    app.kubernetes.io/version: 3.7.11
     app.kubernetes.io/component: gateway
     prometheus.io/service-monitor: 'false'
   annotations:
-    noa.re/manifest-id: dd6444241414c063
+    noa.re/manifest-id: f9a3b019672d85c3
 spec:
   type: ClusterIP
   ports:

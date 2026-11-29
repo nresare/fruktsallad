@@ -7,10 +7,10 @@ metadata:
   labels:
     app.kubernetes.io/name: loki
     app.kubernetes.io/instance: loki
-    app.kubernetes.io/version: 3.7.10
+    app.kubernetes.io/version: 3.7.11
     app.kubernetes.io/component: canary
   annotations:
-    noa.re/manifest-id: 18b290df951b17bf
+    noa.re/manifest-id: 6e871089b2b806e6
 spec:
   type: ClusterIP
   ports:

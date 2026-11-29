@@ -7,10 +7,10 @@ metadata:
   labels:
     app.kubernetes.io/name: loki
     app.kubernetes.io/instance: loki
-    app.kubernetes.io/version: 3.7.10
+    app.kubernetes.io/version: 3.7.11
     app.kubernetes.io/component: gateway
   annotations:
-    noa.re/manifest-id: a795afd999d2b0eb
+    noa.re/manifest-id: cb3cb3bdb029a037
 spec:
   replicas: 1
   strategy:
