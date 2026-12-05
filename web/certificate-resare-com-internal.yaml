@@ -5,7 +5,7 @@ metadata:
   name: resare-com-internal
   namespace: web
   annotations:
-    noa.re/manifest-id: e7201eea6732d2fa
+    noa.re/manifest-id: 90c7004b017d648b
 spec:
   dnsNames:
   - resare-com.web.svc
@@ -16,7 +16,7 @@ spec:
     group: cert-manager.io
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
     rotationPolicy: Always
   renewBefore: 360h
   secretName: resare-com-internal-tls

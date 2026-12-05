@@ -4,12 +4,13 @@ kind: Service
 metadata:
   name: hubble-peer
   namespace: kube-system
+  annotations:
+    argocd.argoproj.io/sync-wave: '1'
+    noa.re/manifest-id: a09762face4627a2
   labels:
     k8s-app: cilium
     app.kubernetes.io/part-of: cilium
     app.kubernetes.io/name: hubble-peer
-  annotations:
-    noa.re/manifest-id: 329fc4bda9f94cdc
 spec:
   selector:
     k8s-app: cilium

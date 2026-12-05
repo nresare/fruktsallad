@@ -9,7 +9,7 @@ metadata:
     app.kubernetes.io/part-of: cilium
     app.kubernetes.io/name: cilium-agent
   annotations:
-    noa.re/manifest-id: 09a696728110e83f
+    noa.re/manifest-id: ac650d126bcd6c2c
 spec:
   selector:
     matchLabels:
@@ -456,6 +456,10 @@ spec:
                 path: common-etcd-client.key
               - key: tls.crt
                 path: common-etcd-client.crt
+          - configMap:
+              name: cluster-local-ca-hubble
+              optional: true
+              items:
               - key: ca.crt
                 path: common-etcd-client-ca.crt
           - secret:
@@ -466,6 +470,10 @@ spec:
                 path: local-etcd-client.key
               - key: tls.crt
                 path: local-etcd-client.crt
+          - configMap:
+              name: cluster-local-ca-hubble
+              optional: true
+              items:
               - key: ca.crt
                 path: local-etcd-client-ca.crt
       - name: host-proc-sys-net
@@ -488,5 +496,9 @@ spec:
                 path: server.crt
               - key: tls.key
                 path: server.key
+          - configMap:
+              name: cluster-local-ca-hubble
+              optional: true
+              items:
               - key: ca.crt
                 path: client-ca.crt
