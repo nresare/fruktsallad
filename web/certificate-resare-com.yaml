@@ -1,0 +1,19 @@
+# Source: resare-com
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: resare-com
+  namespace: web
+  annotations:
+    noa.re/manifest-id: cf115b2fcbb460d6
+spec:
+  dnsNames:
+  - resare.com
+  issuerRef:
+    kind: ClusterIssuer
+    name: letsencrypt
+  privateKey:
+    algorithm: ECDSA
+    size: 384
+    rotationPolicy: Always
+  secretName: resare-com-tls

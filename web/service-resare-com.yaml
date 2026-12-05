@@ -1,0 +1,17 @@
+# Source: resare-com
+apiVersion: v1
+kind: Service
+metadata:
+  name: resare-com
+  namespace: web
+  annotations:
+    noa.re/manifest-id: 98391433ba35063e
+spec:
+  selector:
+    app: resare-com
+  ports:
+  - name: https
+    appProtocol: https
+    protocol: TCP
+    port: 443
+    targetPort: https
