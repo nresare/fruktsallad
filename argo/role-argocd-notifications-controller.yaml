@@ -9,9 +9,9 @@ metadata:
     app.kubernetes.io/instance: argocd
     app.kubernetes.io/component: notifications-controller
     app.kubernetes.io/part-of: argocd
-    app.kubernetes.io/version: v3.6.3
+    app.kubernetes.io/version: v3.6.4
   annotations:
-    noa.re/manifest-id: 5d9d7f2f00a90373
+    noa.re/manifest-id: 1f942ed3654523df
 rules:
 - apiGroups:
   - argoproj.io

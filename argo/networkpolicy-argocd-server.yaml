@@ -7,11 +7,11 @@ metadata:
     app.kubernetes.io/instance: argocd
     app.kubernetes.io/component: server
     app.kubernetes.io/part-of: argocd
-    app.kubernetes.io/version: v3.6.3
+    app.kubernetes.io/version: v3.6.4
   name: argocd-server
   namespace: argo
   annotations:
-    noa.re/manifest-id: 7822bd7fae1f4447
+    noa.re/manifest-id: 012f2acc292cf45c
 spec:
   ingress:
   - {}

@@ -9,9 +9,9 @@ metadata:
     app.kubernetes.io/instance: argocd
     app.kubernetes.io/component: server
     app.kubernetes.io/part-of: argocd
-    app.kubernetes.io/version: v3.6.3
+    app.kubernetes.io/version: v3.6.4
   annotations:
-    noa.re/manifest-id: c71e2d88d4277846
+    noa.re/manifest-id: 7bc456a1874d8307
 rules:
 - apiGroups:
   - ''
