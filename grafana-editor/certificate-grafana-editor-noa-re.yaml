@@ -5,7 +5,7 @@ metadata:
   name: grafana-editor-noa-re
   namespace: grafana-editor
   annotations:
-    noa.re/manifest-id: 1ff37d987b8c8e41
+    noa.re/manifest-id: a66e69991133d4a9
 spec:
   dnsNames:
   - grafana-editor.noa.re
@@ -14,5 +14,6 @@ spec:
     kind: ClusterIssuer
   privateKey:
     algorithm: ECDSA
+    size: 384
     rotationPolicy: Always
   secretName: grafana-editor-noa-re-tls

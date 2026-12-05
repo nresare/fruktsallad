@@ -5,7 +5,7 @@ metadata:
   name: noa-re-extra
   namespace: web
   annotations:
-    noa.re/manifest-id: ea0962f29add4ce6
+    noa.re/manifest-id: 5f9f8809b94dd9e6
 spec:
   dnsNames:
   - nadia.resare.com
@@ -14,5 +14,6 @@ spec:
     kind: ClusterIssuer
   privateKey:
     algorithm: ECDSA
+    size: 384
     rotationPolicy: Always
   secretName: noa-re-extra-tls

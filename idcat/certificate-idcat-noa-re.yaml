@@ -5,7 +5,7 @@ metadata:
   name: idcat-noa-re
   namespace: idcat
   annotations:
-    noa.re/manifest-id: 1ff01757e1ad2cea
+    noa.re/manifest-id: 2a0a9f85dc45d3cc
 spec:
   dnsNames:
   - idcat.noa.re
@@ -14,5 +14,6 @@ spec:
     kind: ClusterIssuer
   privateKey:
     algorithm: ECDSA
+    size: 384
     rotationPolicy: Always
   secretName: idcat-noa-re-tls

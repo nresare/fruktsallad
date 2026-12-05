@@ -5,7 +5,7 @@ metadata:
   name: idfrog-noa-re
   namespace: idfrog
   annotations:
-    noa.re/manifest-id: 8d2506ba674b880e
+    noa.re/manifest-id: 6825d1b3e866dc19
 spec:
   dnsNames:
   - idfrog.noa.re
@@ -14,5 +14,6 @@ spec:
     kind: ClusterIssuer
   privateKey:
     algorithm: ECDSA
+    size: 384
     rotationPolicy: Always
   secretName: idfrog-noa-re-tls

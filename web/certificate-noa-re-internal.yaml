@@ -5,7 +5,7 @@ metadata:
   name: noa-re-internal
   namespace: web
   annotations:
-    noa.re/manifest-id: 5482c3253bf6d738
+    noa.re/manifest-id: e892d22b450ed365
 spec:
   dnsNames:
   - noa-re.web.svc
@@ -16,7 +16,7 @@ spec:
     group: cert-manager.io
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
     rotationPolicy: Always
   renewBefore: 360h
   secretName: noa-re-internal-tls

@@ -5,7 +5,7 @@ metadata:
   name: noa-re
   namespace: web
   annotations:
-    noa.re/manifest-id: 492d05da7cf1a1a4
+    noa.re/manifest-id: d3c88e8eaaab8a9a
 spec:
   dnsNames:
   - noa.re
@@ -14,5 +14,6 @@ spec:
     kind: ClusterIssuer
   privateKey:
     algorithm: ECDSA
+    size: 384
     rotationPolicy: Always
   secretName: noa-re-tls

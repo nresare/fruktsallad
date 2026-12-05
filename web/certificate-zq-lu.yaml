@@ -5,7 +5,7 @@ metadata:
   name: zq-lu
   namespace: web
   annotations:
-    noa.re/manifest-id: 637edcfc5ffbffea
+    noa.re/manifest-id: 9e7be3965d9b907b
 spec:
   dnsNames:
   - zq.lu
@@ -14,5 +14,6 @@ spec:
     kind: ClusterIssuer
   privateKey:
     algorithm: ECDSA
+    size: 384
     rotationPolicy: Always
   secretName: zq-lu-tls

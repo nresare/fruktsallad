@@ -5,7 +5,7 @@ metadata:
   name: relcoord-noa-re
   namespace: relcoord
   annotations:
-    noa.re/manifest-id: f4e9fda47a35fde2
+    noa.re/manifest-id: 28b210f3a8b8a54a
 spec:
   dnsNames:
   - relcoord.noa.re
@@ -14,5 +14,6 @@ spec:
     kind: ClusterIssuer
   privateKey:
     algorithm: ECDSA
+    size: 384
     rotationPolicy: Always
   secretName: relcoord-noa-re-tls
