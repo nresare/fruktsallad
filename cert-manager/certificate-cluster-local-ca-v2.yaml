@@ -1,0 +1,26 @@
+# Source: cert-manager
+apiVersion: cert-manager.io/v1
+kind: Certificate
+metadata:
+  name: cluster-local-ca-v2
+  namespace: cert-manager
+  annotations:
+    noa.re/manifest-id: 78064d4f2d361250
+spec:
+  commonName: berries cluster-local CA v2
+  duration: 87600h
+  isCA: true
+  issuerRef:
+    name: cluster-local-selfsigned
+    kind: ClusterIssuer
+    group: cert-manager.io
+  privateKey:
+    algorithm: ECDSA
+    size: 384
+    rotationPolicy: Never
+  renewBefore: 8760h
+  secretName: cluster-local-ca-v2
+  usages:
+  - cert sign
+  - crl sign
+  - digital signature
