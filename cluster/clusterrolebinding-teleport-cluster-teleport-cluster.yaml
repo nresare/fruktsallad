@@ -7,10 +7,10 @@ metadata:
     app.kubernetes.io/name: teleport-cluster
     app.kubernetes.io/instance: teleport-cluster
     app.kubernetes.io/component: auth
-    app.kubernetes.io/version: 19.0.1
+    app.kubernetes.io/version: 19.0.2
     teleport.dev/majorVersion: '19'
   annotations:
-    noa.re/manifest-id: 4d7b90baf0e6a30f
+    noa.re/manifest-id: 357658ad4a428208
 roleRef:
   apiGroup: rbac.authorization.k8s.io
   kind: ClusterRole

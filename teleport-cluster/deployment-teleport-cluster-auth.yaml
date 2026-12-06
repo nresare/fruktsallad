@@ -8,11 +8,11 @@ metadata:
     app.kubernetes.io/name: teleport-cluster
     app.kubernetes.io/instance: teleport-cluster
     app.kubernetes.io/component: auth
-    app.kubernetes.io/version: 19.0.1
+    app.kubernetes.io/version: 19.0.2
     teleport.dev/majorVersion: '19'
     app: teleport-cluster
   annotations:
-    noa.re/manifest-id: e5c122bee363941d
+    noa.re/manifest-id: dd1817661abc018d
 spec:
   replicas: 1
   strategy:
@@ -25,12 +25,12 @@ spec:
   template:
     metadata:
       annotations:
-        checksum/config: 55767153eaf94d776110e1404a9c0fa8c27795da105ff617d12e9fd7a7a03d7d
+        checksum/config: fa9eb35adaf67026e1956944e999fdcc2623f3bb9fc82a6aa9a5aea70183497a
       labels:
         app.kubernetes.io/name: teleport-cluster
         app.kubernetes.io/instance: teleport-cluster
         app.kubernetes.io/component: auth
-        app.kubernetes.io/version: 19.0.1
+        app.kubernetes.io/version: 19.0.2
         teleport.dev/majorVersion: '19'
         app: teleport-cluster
     spec:
@@ -67,7 +67,7 @@ spec:
             topologyKey: kubernetes.io/hostname
       containers:
       - name: teleport
-        image: public.ecr.aws/gravitational/teleport-distroless:19.0.1
+        image: public.ecr.aws/gravitational/teleport-distroless:19.0.2
         imagePullPolicy: IfNotPresent
         args:
         - --diag-addr=0.0.0.0:3000
