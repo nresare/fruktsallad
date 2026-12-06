@@ -11,7 +11,7 @@ metadata:
     name: memcached-results-cache
   namespace: loki
   annotations:
-    noa.re/manifest-id: bccaa7f68a1659c0
+    noa.re/manifest-id: 9ccfefd1a062569e
 spec:
   podManagementPolicy: Parallel
   replicas: 1
@@ -50,7 +50,7 @@ spec:
       terminationGracePeriodSeconds: 60
       containers:
       - name: memcached
-        image: docker.io/library/memcached:1.6.45-alpine
+        image: docker.io/library/memcached:1.6.46-alpine
         imagePullPolicy: IfNotPresent
         resources:
           limits:

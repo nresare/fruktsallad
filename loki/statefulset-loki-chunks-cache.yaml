@@ -11,7 +11,7 @@ metadata:
     name: memcached-chunks-cache
   namespace: loki
   annotations:
-    noa.re/manifest-id: 3480284365ad463c
+    noa.re/manifest-id: 8a7a33927a2f734a
 spec:
   podManagementPolicy: Parallel
   replicas: 1
@@ -50,7 +50,7 @@ spec:
       terminationGracePeriodSeconds: 60
       containers:
       - name: memcached
-        image: docker.io/library/memcached:1.6.45-alpine
+        image: docker.io/library/memcached:1.6.46-alpine
         imagePullPolicy: IfNotPresent
         resources:
           limits:
