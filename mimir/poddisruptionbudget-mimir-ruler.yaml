@@ -7,10 +7,10 @@ metadata:
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: ruler
-    app.kubernetes.io/version: 3.2.3
+    app.kubernetes.io/version: 3.2.7
   namespace: mimir
   annotations:
-    noa.re/manifest-id: 784c2f5a006ba3b5
+    noa.re/manifest-id: b7678cb348406f50
 spec:
   selector:
     matchLabels:

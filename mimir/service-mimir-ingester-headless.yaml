@@ -8,11 +8,11 @@ metadata:
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: ingester
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: 3.2.3
+    app.kubernetes.io/version: 3.2.7
     prometheus.io/service-monitor: 'false'
   namespace: mimir
   annotations:
-    noa.re/manifest-id: 79ab0721a67bf17c
+    noa.re/manifest-id: 3aa8eb0cca241c97
 spec:
   type: ClusterIP
   clusterIP: None

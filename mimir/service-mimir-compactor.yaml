@@ -8,10 +8,10 @@ metadata:
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: compactor
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: 3.2.3
+    app.kubernetes.io/version: 3.2.7
   namespace: mimir
   annotations:
-    noa.re/manifest-id: 62123fdb0868025d
+    noa.re/manifest-id: c9e8471be52274e0
 spec:
   type: ClusterIP
   internalTrafficPolicy: Cluster

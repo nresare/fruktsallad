@@ -7,10 +7,10 @@ metadata:
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: overrides-exporter
-    app.kubernetes.io/version: 3.2.3
+    app.kubernetes.io/version: 3.2.7
   namespace: mimir
   annotations:
-    noa.re/manifest-id: eeb286e7d41da8de
+    noa.re/manifest-id: e1bf3a72bb740c75
 spec:
   type: ClusterIP
   internalTrafficPolicy: Cluster

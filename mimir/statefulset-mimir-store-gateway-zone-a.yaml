@@ -8,7 +8,7 @@ metadata:
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: store-gateway
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: 3.2.3
+    app.kubernetes.io/version: 3.2.7
     name: store-gateway-zone-a
     rollout-group: store-gateway
     zone: zone-a
@@ -18,7 +18,7 @@ metadata:
     rollout-max-unavailable: '50'
     grafana.com/prepare-downscale-http-path: store-gateway/prepare-shutdown
     grafana.com/prepare-downscale-http-port: '8080'
-    noa.re/manifest-id: f1bcff92603a3fb5
+    noa.re/manifest-id: cc24b820526db15b
   namespace: mimir
 spec:
   podManagementPolicy: OrderedReady
@@ -49,14 +49,14 @@ spec:
       labels:
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: 3.2.3
+        app.kubernetes.io/version: 3.2.7
         app.kubernetes.io/component: store-gateway
         app.kubernetes.io/part-of: memberlist
         name: store-gateway-zone-a
         rollout-group: store-gateway
         zone: zone-a
       annotations:
-        checksum/config: 094042d977c390ab0db67e14820cbcd5d3c0de9408831b4d0fe7e14cf10536d0
+        checksum/config: e6f1c25a506c8d29cca5586c12717222d051da416a0040e721285d6d60027a52
       namespace: mimir
     spec:
       serviceAccountName: mimir
@@ -98,7 +98,7 @@ spec:
         emptyDir: {}
       containers:
       - name: store-gateway
-        image: docker.io/grafana/mimir:3.2.3
+        image: docker.io/grafana/mimir:3.2.7
         imagePullPolicy: IfNotPresent
         args:
         - -target=store-gateway

@@ -8,9 +8,9 @@ metadata:
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: query-scheduler
-    app.kubernetes.io/version: 3.2.3
+    app.kubernetes.io/version: 3.2.7
   annotations:
-    noa.re/manifest-id: e8580f3ab9c90af1
+    noa.re/manifest-id: 6b1ede9638d31b62
 spec:
   type: ClusterIP
   internalTrafficPolicy: Cluster

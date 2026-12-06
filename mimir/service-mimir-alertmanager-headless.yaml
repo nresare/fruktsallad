@@ -8,11 +8,11 @@ metadata:
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: alertmanager
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: 3.2.3
+    app.kubernetes.io/version: 3.2.7
     prometheus.io/service-monitor: 'false'
   namespace: mimir
   annotations:
-    noa.re/manifest-id: 3c48b64f634c7127
+    noa.re/manifest-id: 0a76d4a82ce543e7
 spec:
   type: ClusterIP
   clusterIP: None

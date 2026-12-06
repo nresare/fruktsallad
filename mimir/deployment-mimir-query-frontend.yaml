@@ -7,10 +7,10 @@ metadata:
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: query-frontend
-    app.kubernetes.io/version: 3.2.3
+    app.kubernetes.io/version: 3.2.7
   namespace: mimir
   annotations:
-    noa.re/manifest-id: de0f0279c1924721
+    noa.re/manifest-id: 4758fa761885bbad
 spec:
   replicas: 1
   selector:
@@ -28,10 +28,10 @@ spec:
       labels:
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: 3.2.3
+        app.kubernetes.io/version: 3.2.7
         app.kubernetes.io/component: query-frontend
       annotations:
-        checksum/config: 094042d977c390ab0db67e14820cbcd5d3c0de9408831b4d0fe7e14cf10536d0
+        checksum/config: e6f1c25a506c8d29cca5586c12717222d051da416a0040e721285d6d60027a52
       namespace: mimir
     spec:
       serviceAccountName: mimir
@@ -44,7 +44,7 @@ spec:
           type: RuntimeDefault
       containers:
       - name: query-frontend
-        image: docker.io/grafana/mimir:3.2.3
+        image: docker.io/grafana/mimir:3.2.7
         imagePullPolicy: IfNotPresent
         args:
         - -target=query-frontend

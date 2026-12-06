@@ -8,13 +8,13 @@ metadata:
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: store-gateway
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: 3.2.3
+    app.kubernetes.io/version: 3.2.7
     name: store-gateway-zone-a
     rollout-group: store-gateway
     zone: zone-a
   namespace: mimir
   annotations:
-    noa.re/manifest-id: 6dd10705078e774b
+    noa.re/manifest-id: f99322b4f586cbfa
 spec:
   type: ClusterIP
   internalTrafficPolicy: Cluster

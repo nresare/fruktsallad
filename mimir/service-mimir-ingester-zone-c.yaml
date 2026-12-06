@@ -8,13 +8,13 @@ metadata:
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: ingester
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: 3.2.3
+    app.kubernetes.io/version: 3.2.7
     name: ingester-zone-c
     rollout-group: ingester
     zone: zone-c
   namespace: mimir
   annotations:
-    noa.re/manifest-id: 14d5164cfc2fb7f0
+    noa.re/manifest-id: 60f7485d752dac8a
 spec:
   type: ClusterIP
   internalTrafficPolicy: Cluster

@@ -6,10 +6,10 @@ metadata:
   labels:
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
-    app.kubernetes.io/version: 3.2.3
+    app.kubernetes.io/version: 3.2.7
   namespace: mimir
   annotations:
-    noa.re/manifest-id: 5c267d0658094638
+    noa.re/manifest-id: f2ed754052c9500a
 data:
   mimir.yaml: |2
 

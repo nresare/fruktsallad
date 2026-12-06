@@ -7,10 +7,10 @@ metadata:
     app.kubernetes.io/name: mimir
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: gateway-nginx
-    app.kubernetes.io/version: 3.2.3
+    app.kubernetes.io/version: 3.2.7
   namespace: mimir
   annotations:
-    noa.re/manifest-id: 9fbe6e6a97bca4c6
+    noa.re/manifest-id: 3ddc27c02cd0db98
 data:
   nginx.conf: |
     worker_processes  5;  ## Default: 1

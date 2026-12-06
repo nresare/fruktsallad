@@ -8,10 +8,10 @@ metadata:
     app.kubernetes.io/instance: mimir
     app.kubernetes.io/component: alertmanager
     app.kubernetes.io/part-of: memberlist
-    app.kubernetes.io/version: 3.2.3
+    app.kubernetes.io/version: 3.2.7
   namespace: mimir
   annotations:
-    noa.re/manifest-id: 3b89c71930f61c09
+    noa.re/manifest-id: aa7b028be123b952
 spec:
   replicas: 1
   selector:
@@ -38,12 +38,12 @@ spec:
       labels:
         app.kubernetes.io/name: mimir
         app.kubernetes.io/instance: mimir
-        app.kubernetes.io/version: 3.2.3
+        app.kubernetes.io/version: 3.2.7
         app.kubernetes.io/component: alertmanager
         app.kubernetes.io/part-of: memberlist
       annotations:
-        checksum/config: 094042d977c390ab0db67e14820cbcd5d3c0de9408831b4d0fe7e14cf10536d0
-        checksum/alertmanager-fallback-config: e7679f68c5f9f5735b4c85510e8eaec5a442e17d1ba142c7fa2cfa1bc92f0f42
+        checksum/config: e6f1c25a506c8d29cca5586c12717222d051da416a0040e721285d6d60027a52
+        checksum/alertmanager-fallback-config: d8b5e3856f5a2db1cfcadf86587e8a0a3c4c50be7e8e35e6e9a093ad19a632a6
       namespace: mimir
     spec:
       serviceAccountName: mimir
@@ -90,7 +90,7 @@ spec:
               path: sts.amazonaws.com
       containers:
       - name: alertmanager
-        image: docker.io/grafana/mimir:3.2.3
+        image: docker.io/grafana/mimir:3.2.7
         imagePullPolicy: IfNotPresent
         args:
         - -target=alertmanager
