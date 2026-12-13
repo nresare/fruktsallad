@@ -6,17 +6,17 @@ metadata:
   namespace: tempo
   labels:
     app: tempo
-    chart: tempo-3.2.1
+    chart: tempo-3.2.2
     heritage: Helm
   annotations:
-    noa.re/manifest-id: 569a34d6b8560204
+    noa.re/manifest-id: e80139074e694d92
 spec:
   selector:
     matchLabels:
-      helm.sh/chart: tempo-3.2.1
+      helm.sh/chart: tempo-3.2.2
       app.kubernetes.io/name: tempo
       app.kubernetes.io/instance: tempo
-      app.kubernetes.io/version: 3.1.1
+      app.kubernetes.io/version: 3.1.2
       app.kubernetes.io/managed-by: Helm
     matchExpressions:
     - key: prometheus.io/service-monitor

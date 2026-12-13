@@ -7,9 +7,9 @@ metadata:
   labels:
     app.kubernetes.io/name: tempo
     app.kubernetes.io/instance: tempo
-    app.kubernetes.io/version: 3.1.1
+    app.kubernetes.io/version: 3.1.2
   annotations:
-    noa.re/manifest-id: 9ecc6acd33bf36a3
+    noa.re/manifest-id: 8b8344da5aba9a0c
 data:
   overrides.yaml: |
     overrides:
