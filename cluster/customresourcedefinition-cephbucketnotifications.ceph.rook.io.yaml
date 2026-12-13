@@ -4,7 +4,7 @@ kind: CustomResourceDefinition
 metadata:
   annotations:
     controller-gen.kubebuilder.io/version: v0.19.0
-    noa.re/manifest-id: 793fa30c556f365c
+    noa.re/manifest-id: d1db67257d3a6df3
   name: cephbucketnotifications.ceph.rook.io
 spec:
   group: ceph.rook.io
@@ -82,7 +82,8 @@ spec:
                       type: object
                     type: array
                   metadataFilters:
-                    description: Filters based on the object's metadata
+                    description: 'NOT IMPLEMENTED: This setting has no effect. See
+                      https://github.com/rook/rook/issues/18360.'
                     items:
                       description: NotificationFilterRule represents a single rule
                         in the Notification Filter spec
@@ -100,7 +101,8 @@ spec:
                       type: object
                     type: array
                   tagFilters:
-                    description: Filters based on the object's tags
+                    description: 'NOT IMPLEMENTED: This setting has no effect. See
+                      https://github.com/rook/rook/issues/18360.'
                     items:
                       description: NotificationFilterRule represents a single rule
                         in the Notification Filter spec

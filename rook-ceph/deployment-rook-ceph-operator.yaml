@@ -9,11 +9,11 @@ metadata:
     storage-backend: ceph
     app.kubernetes.io/name: rook-ceph
     app.kubernetes.io/instance: rook
-    app.kubernetes.io/version: v1.21.3
+    app.kubernetes.io/version: v1.21.4
     app.kubernetes.io/part-of: rook-ceph-operator
     app.kubernetes.io/created-by: helm
   annotations:
-    noa.re/manifest-id: 9e8791925f5f472e
+    noa.re/manifest-id: acc3bc4b09165944
 spec:
   replicas: 1
   selector:
@@ -33,7 +33,7 @@ spec:
         tolerationSeconds: 5
       containers:
       - name: rook-ceph-operator
-        image: docker.io/rook/ceph:v1.21.3
+        image: docker.io/rook/ceph:v1.21.4
         imagePullPolicy: IfNotPresent
         args:
         - ceph

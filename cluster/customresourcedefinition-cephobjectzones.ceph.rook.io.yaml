@@ -4,7 +4,7 @@ kind: CustomResourceDefinition
 metadata:
   annotations:
     controller-gen.kubebuilder.io/version: v0.19.0
-    noa.re/manifest-id: 0022a3343828699c
+    noa.re/manifest-id: 81a61777cdae1375
   name: cephobjectzones.ceph.rook.io
 spec:
   group: ceph.rook.io
@@ -159,6 +159,22 @@ spec:
                         - 1Mi
                         pattern: ^(\+|-)?(([0-9]+(\.[0-9]*)?)|(\.[0-9]+))(([KMGTPE]i)|[numkMGTPE]|([eE](\+|-)?(([0-9]+(\.[0-9]*)?)|(\.[0-9]+))))?$
                         x-kubernetes-int-or-string: true
+                      technique:
+                        description: |-
+                          The erasure code technique. isa supports reed_sol_van and cauchy; jerasure supports the rest.
+                          If absent, the technique of the cluster's default erasure code profile is used.
+                          Ceph can't change the technique of an existing pool, so choose it when you create the pool.
+                          Changing it later leaves the pool as it is, and Rook reports an error until it's changed back.
+                        enum:
+                        - reed_sol_van
+                        - cauchy
+                        - reed_sol_r6_op
+                        - cauchy_orig
+                        - cauchy_good
+                        - liberation
+                        - blaum_roth
+                        - liber8tion
+                        type: string
                     required:
                     - codingChunks
                     - dataChunks
@@ -406,6 +422,22 @@ spec:
                         - 1Mi
                         pattern: ^(\+|-)?(([0-9]+(\.[0-9]*)?)|(\.[0-9]+))(([KMGTPE]i)|[numkMGTPE]|([eE](\+|-)?(([0-9]+(\.[0-9]*)?)|(\.[0-9]+))))?$
                         x-kubernetes-int-or-string: true
+                      technique:
+                        description: |-
+                          The erasure code technique. isa supports reed_sol_van and cauchy; jerasure supports the rest.
+                          If absent, the technique of the cluster's default erasure code profile is used.
+                          Ceph can't change the technique of an existing pool, so choose it when you create the pool.
+                          Changing it later leaves the pool as it is, and Rook reports an error until it's changed back.
+                        enum:
+                        - reed_sol_van
+                        - cauchy
+                        - reed_sol_r6_op
+                        - cauchy_orig
+                        - cauchy_good
+                        - liberation
+                        - blaum_roth
+                        - liber8tion
+                        type: string
                     required:
                     - codingChunks
                     - dataChunks
@@ -660,8 +692,8 @@ spec:
                       type: object
                     type: array
                   preserveRadosNamespaceDataOnDelete:
-                    description: Whether the RADOS namespaces should be preserved
-                      on deletion of the object store
+                    description: 'NOT IMPLEMENTED: This setting has no effect. See
+                      https://github.com/rook/rook/issues/13921.'
                     type: boolean
                 type: object
               zoneGroup:
