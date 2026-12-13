@@ -6,11 +6,11 @@ metadata:
   labels:
     app.kubernetes.io/name: alloy
     app.kubernetes.io/instance: alloy
-    app.kubernetes.io/version: v1.22.0
+    app.kubernetes.io/version: v1.22.1
     app.kubernetes.io/part-of: alloy
     app.kubernetes.io/component: rbac
   annotations:
-    noa.re/manifest-id: c2f945a5bd542d81
+    noa.re/manifest-id: 01f094526315c9f0
 roleRef:
   apiGroup: rbac.authorization.k8s.io
   kind: ClusterRole
