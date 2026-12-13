@@ -9,9 +9,9 @@ metadata:
     app.kubernetes.io/instance: argocd
     app.kubernetes.io/component: application-controller
     app.kubernetes.io/part-of: argocd
-    app.kubernetes.io/version: v3.6.4
+    app.kubernetes.io/version: v3.6.6
   annotations:
-    noa.re/manifest-id: ffd363915ab77918
+    noa.re/manifest-id: 7ac0f3d98ac73496
 spec:
   clusterIP: None
   selector:

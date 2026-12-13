@@ -9,9 +9,9 @@ metadata:
     app.kubernetes.io/instance: argocd
     app.kubernetes.io/component: repo-server
     app.kubernetes.io/part-of: argocd
-    app.kubernetes.io/version: v3.6.4
+    app.kubernetes.io/version: v3.6.6
   annotations:
-    noa.re/manifest-id: 9aa81c8e38c6d511
+    noa.re/manifest-id: b91601c29f298f38
 roleRef:
   apiGroup: rbac.authorization.k8s.io
   kind: Role
