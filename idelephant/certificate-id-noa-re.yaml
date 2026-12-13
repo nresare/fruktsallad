@@ -5,7 +5,7 @@ metadata:
   name: id-noa-re
   namespace: idelephant
   annotations:
-    noa.re/manifest-id: 42244ee29bb6c6a8
+    noa.re/manifest-id: 895e56da54e1fdbe
 spec:
   dnsNames:
   - id.noa.re
@@ -14,5 +14,6 @@ spec:
     kind: ClusterIssuer
   privateKey:
     algorithm: ECDSA
+    size: 384
     rotationPolicy: Always
   secretName: id-noa-re-tls
