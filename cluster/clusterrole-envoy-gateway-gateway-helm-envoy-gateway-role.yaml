@@ -7,9 +7,9 @@ metadata:
   labels:
     app.kubernetes.io/name: gateway-helm
     app.kubernetes.io/instance: envoy-gateway
-    app.kubernetes.io/version: v1.10.0
+    app.kubernetes.io/version: v1.10.1
   annotations:
-    noa.re/manifest-id: f07682d17368775f
+    noa.re/manifest-id: f68598cc39b9e7fc
 rules:
 - apiGroups:
   - ''

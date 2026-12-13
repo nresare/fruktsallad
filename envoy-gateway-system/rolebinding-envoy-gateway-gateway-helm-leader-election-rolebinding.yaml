@@ -7,9 +7,9 @@ metadata:
   labels:
     app.kubernetes.io/name: gateway-helm
     app.kubernetes.io/instance: envoy-gateway
-    app.kubernetes.io/version: v1.10.0
+    app.kubernetes.io/version: v1.10.1
   annotations:
-    noa.re/manifest-id: 33b727c36f4f2dcd
+    noa.re/manifest-id: 4b6d54aa868ec2a3
 roleRef:
   apiGroup: rbac.authorization.k8s.io
   kind: Role
