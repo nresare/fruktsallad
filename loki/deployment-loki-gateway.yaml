@@ -10,7 +10,7 @@ metadata:
     app.kubernetes.io/version: 3.7.11
     app.kubernetes.io/component: gateway
   annotations:
-    noa.re/manifest-id: cb3cb3bdb029a037
+    noa.re/manifest-id: a4f14b186f32556f
 spec:
   replicas: 1
   strategy:
@@ -43,7 +43,7 @@ spec:
       terminationGracePeriodSeconds: 30
       containers:
       - name: nginx
-        image: docker.io/nginx/nginx-unprivileged:1.31.10-alpine3.24
+        image: docker.io/nginx/nginx-unprivileged:1.31.11-alpine3.24
         imagePullPolicy: IfNotPresent
         ports:
         - name: http
