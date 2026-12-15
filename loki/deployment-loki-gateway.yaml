@@ -10,7 +10,7 @@ metadata:
     app.kubernetes.io/version: 3.7.11
     app.kubernetes.io/component: gateway
   annotations:
-    noa.re/manifest-id: a4f14b186f32556f
+    noa.re/manifest-id: bd7b984864c84292
 spec:
   replicas: 1
   strategy:
@@ -24,7 +24,7 @@ spec:
   template:
     metadata:
       annotations:
-        checksum/config: 96e55b01fd25c9bc77253eba567a2c245c16514993dc136dd07a7a4c8d18a653
+        checksum/config: 4e34bfb5caf09155b3db1160e23cf19fc4843e16571d0e771ca49e74f615c35d
       labels:
         app.kubernetes.io/name: loki
         app.kubernetes.io/instance: loki
@@ -71,7 +71,7 @@ spec:
         - name: docker-entrypoint-d-override
           mountPath: /docker-entrypoint.d
       - name: exporter
-        image: ghcr.io/jkroepke/access-log-exporter:1.0.4
+        image: ghcr.io/jkroepke/access-log-exporter:1.0.5
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 4040
