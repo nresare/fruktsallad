@@ -7,10 +7,10 @@ metadata:
   labels:
     app.kubernetes.io/name: alloy
     app.kubernetes.io/instance: alloy
-    app.kubernetes.io/version: v1.22.1
+    app.kubernetes.io/version: v1.23.0
     app.kubernetes.io/part-of: alloy
   annotations:
-    noa.re/manifest-id: aa08fd58b8a5d9f7
+    noa.re/manifest-id: 17b4879f0d44bf7d
 spec:
   replicas: 1
   minReadySeconds: 10
@@ -30,7 +30,7 @@ spec:
       serviceAccountName: alloy
       containers:
       - name: alloy
-        image: docker.io/grafana/alloy:v1.22.1
+        image: docker.io/grafana/alloy:v1.23.0
         imagePullPolicy: IfNotPresent
         args:
         - run
