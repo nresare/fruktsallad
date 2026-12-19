@@ -5,13 +5,13 @@ metadata:
   name: cert-manager-cluster-view
   labels:
     app: cert-manager
-    app.kubernetes.io/name: cert-manager
-    app.kubernetes.io/instance: cert-manager
     app.kubernetes.io/component: controller
-    app.kubernetes.io/version: v1.21.3
+    app.kubernetes.io/instance: cert-manager
+    app.kubernetes.io/name: cert-manager
+    app.kubernetes.io/version: v1.22.0
     rbac.authorization.k8s.io/aggregate-to-cluster-reader: 'true'
   annotations:
-    noa.re/manifest-id: e879e5da2f9c3b85
+    noa.re/manifest-id: 54cf9343f8469b7b
 rules:
 - apiGroups:
   - cert-manager.io

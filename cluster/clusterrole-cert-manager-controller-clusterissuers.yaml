@@ -5,12 +5,12 @@ metadata:
   name: cert-manager-controller-clusterissuers
   labels:
     app: cert-manager
-    app.kubernetes.io/name: cert-manager
-    app.kubernetes.io/instance: cert-manager
     app.kubernetes.io/component: controller
-    app.kubernetes.io/version: v1.21.3
+    app.kubernetes.io/instance: cert-manager
+    app.kubernetes.io/name: cert-manager
+    app.kubernetes.io/version: v1.22.0
   annotations:
-    noa.re/manifest-id: 88d75d27e1266ba9
+    noa.re/manifest-id: cf865491f30cd109
 rules:
 - apiGroups:
   - cert-manager.io

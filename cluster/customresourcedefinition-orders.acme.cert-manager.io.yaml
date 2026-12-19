@@ -5,12 +5,12 @@ metadata:
   name: orders.acme.cert-manager.io
   labels:
     app: cert-manager
-    app.kubernetes.io/name: cert-manager
-    app.kubernetes.io/instance: cert-manager
     app.kubernetes.io/component: crds
-    app.kubernetes.io/version: v1.21.3
+    app.kubernetes.io/instance: cert-manager
+    app.kubernetes.io/name: cert-manager
+    app.kubernetes.io/version: v1.22.0
   annotations:
-    noa.re/manifest-id: 3bc6c257dcec6c9e
+    noa.re/manifest-id: f92750bd43d0f52a
 spec:
   group: acme.cert-manager.io
   names:

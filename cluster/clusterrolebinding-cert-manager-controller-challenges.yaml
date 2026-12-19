@@ -5,12 +5,12 @@ metadata:
   name: cert-manager-controller-challenges
   labels:
     app: cert-manager
-    app.kubernetes.io/name: cert-manager
-    app.kubernetes.io/instance: cert-manager
     app.kubernetes.io/component: controller
-    app.kubernetes.io/version: v1.21.3
+    app.kubernetes.io/instance: cert-manager
+    app.kubernetes.io/name: cert-manager
+    app.kubernetes.io/version: v1.22.0
   annotations:
-    noa.re/manifest-id: 246106a1c94197eb
+    noa.re/manifest-id: 771f9511955ae477
 roleRef:
   apiGroup: rbac.authorization.k8s.io
   kind: ClusterRole

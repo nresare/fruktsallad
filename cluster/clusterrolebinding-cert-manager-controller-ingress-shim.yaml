@@ -5,12 +5,12 @@ metadata:
   name: cert-manager-controller-ingress-shim
   labels:
     app: cert-manager
-    app.kubernetes.io/name: cert-manager
-    app.kubernetes.io/instance: cert-manager
     app.kubernetes.io/component: controller
-    app.kubernetes.io/version: v1.21.3
+    app.kubernetes.io/instance: cert-manager
+    app.kubernetes.io/name: cert-manager
+    app.kubernetes.io/version: v1.22.0
   annotations:
-    noa.re/manifest-id: 6ee10e8a835b7eef
+    noa.re/manifest-id: 5bb0533ecedea237
 roleRef:
   apiGroup: rbac.authorization.k8s.io
   kind: ClusterRole

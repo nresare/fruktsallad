@@ -6,12 +6,12 @@ metadata:
   namespace: cert-manager
   labels:
     app: cert-manager
-    app.kubernetes.io/name: cert-manager
-    app.kubernetes.io/instance: cert-manager
     app.kubernetes.io/component: controller
-    app.kubernetes.io/version: v1.21.3
+    app.kubernetes.io/instance: cert-manager
+    app.kubernetes.io/name: cert-manager
+    app.kubernetes.io/version: v1.22.0
   annotations:
-    noa.re/manifest-id: 44639e5230cb581a
+    noa.re/manifest-id: bc87292f24f253c4
 spec:
   replicas: 1
   selector:
@@ -23,10 +23,10 @@ spec:
     metadata:
       labels:
         app: cert-manager
-        app.kubernetes.io/name: cert-manager
-        app.kubernetes.io/instance: cert-manager
         app.kubernetes.io/component: controller
-        app.kubernetes.io/version: v1.21.3
+        app.kubernetes.io/instance: cert-manager
+        app.kubernetes.io/name: cert-manager
+        app.kubernetes.io/version: v1.22.0
       annotations:
         prometheus.io/path: /metrics
         prometheus.io/scrape: 'true'
@@ -40,13 +40,13 @@ spec:
           type: RuntimeDefault
       containers:
       - name: cert-manager-controller
-        image: quay.io/jetstack/cert-manager-controller:v1.21.3
+        image: quay.io/jetstack/cert-manager-controller:v1.22.0
         imagePullPolicy: IfNotPresent
         args:
         - --v=2
         - --cluster-resource-namespace=$(POD_NAMESPACE)
         - --leader-election-namespace=kube-system
-        - --acme-http01-solver-image=quay.io/jetstack/cert-manager-acmesolver:v1.21.3
+        - --acme-http01-solver-image=quay.io/jetstack/cert-manager-acmesolver:v1.22.0
         - --max-concurrent-challenges=60
         ports:
         - containerPort: 9402

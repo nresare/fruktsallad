@@ -6,12 +6,12 @@ metadata:
   namespace: cert-manager
   labels:
     app: cert-manager
-    app.kubernetes.io/name: cert-manager
-    app.kubernetes.io/instance: cert-manager
     app.kubernetes.io/component: controller
-    app.kubernetes.io/version: v1.21.3
+    app.kubernetes.io/instance: cert-manager
+    app.kubernetes.io/name: cert-manager
+    app.kubernetes.io/version: v1.22.0
   annotations:
-    noa.re/manifest-id: 6732de90f59cc37d
+    noa.re/manifest-id: bbd99e6dcd2b850d
 spec:
   type: ClusterIP
   ports:

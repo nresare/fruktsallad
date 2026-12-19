@@ -5,12 +5,12 @@ metadata:
   name: cert-manager-cainjector
   labels:
     app: cainjector
-    app.kubernetes.io/name: cainjector
-    app.kubernetes.io/instance: cert-manager
     app.kubernetes.io/component: cainjector
-    app.kubernetes.io/version: v1.21.3
+    app.kubernetes.io/instance: cert-manager
+    app.kubernetes.io/name: cainjector
+    app.kubernetes.io/version: v1.22.0
   annotations:
-    noa.re/manifest-id: ce55f2d6bd43e211
+    noa.re/manifest-id: e4bc5874137e5178
 roleRef:
   apiGroup: rbac.authorization.k8s.io
   kind: ClusterRole

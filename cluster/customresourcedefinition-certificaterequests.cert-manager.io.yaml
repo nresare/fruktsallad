@@ -5,12 +5,12 @@ metadata:
   name: certificaterequests.cert-manager.io
   labels:
     app: cert-manager
-    app.kubernetes.io/name: cert-manager
-    app.kubernetes.io/instance: cert-manager
     app.kubernetes.io/component: crds
-    app.kubernetes.io/version: v1.21.3
+    app.kubernetes.io/instance: cert-manager
+    app.kubernetes.io/name: cert-manager
+    app.kubernetes.io/version: v1.22.0
   annotations:
-    noa.re/manifest-id: e2293315c12675b5
+    noa.re/manifest-id: b5bd8b6d1a870076
 spec:
   group: cert-manager.io
   names:
@@ -174,7 +174,11 @@ spec:
                   ExtKeyUsage extension, these extensions must have the same values
                   as specified here without any additional values.
 
-                  If unset, defaults to `digital signature` and `key encipherment`.
+                  If unset, defaults to `digital signature` and `key encipherment`, or to
+                  `digital signature` alone if the CSR has an ECDSA, Ed25519 or ML-DSA
+                  public key. A CSR with an ECDSA or Ed25519 public key which encodes
+                  `digital signature` and `key encipherment` is also accepted, and is
+                  issued with those usages.
                 items:
                   description: |-
                     KeyUsage specifies valid usage contexts for keys.

@@ -5,14 +5,14 @@ metadata:
   name: cert-manager-edit
   labels:
     app: cert-manager
-    app.kubernetes.io/name: cert-manager
-    app.kubernetes.io/instance: cert-manager
     app.kubernetes.io/component: controller
-    app.kubernetes.io/version: v1.21.3
-    rbac.authorization.k8s.io/aggregate-to-edit: 'true'
+    app.kubernetes.io/instance: cert-manager
+    app.kubernetes.io/name: cert-manager
+    app.kubernetes.io/version: v1.22.0
     rbac.authorization.k8s.io/aggregate-to-admin: 'true'
+    rbac.authorization.k8s.io/aggregate-to-edit: 'true'
   annotations:
-    noa.re/manifest-id: 7c73ca7fafd10902
+    noa.re/manifest-id: bffd7c2b69f05946
 rules:
 - apiGroups:
   - cert-manager.io
