@@ -10,7 +10,7 @@ metadata:
     app.kubernetes.io/version: 3.7.11
     app.kubernetes.io/component: single-binary
   annotations:
-    noa.re/manifest-id: 58c5e0fd7fb16c62
+    noa.re/manifest-id: da8dc2dc493a52eb
 spec:
   replicas: 3
   podManagementPolicy: Parallel
@@ -27,7 +27,7 @@ spec:
   template:
     metadata:
       annotations:
-        checksum/config: 7e5afb47a3653c19fe367584eb6de8f6d27a699d7a28a7f45cf313aba0079a1d
+        checksum/config: 516059b110ba09f9312449ad5ea479a00d654c9d543e948d510ddbc0797ea6f0
         storage/size: 10Gi
         kubectl.kubernetes.io/default-container: loki
       labels:
