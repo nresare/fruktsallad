@@ -6,9 +6,9 @@ metadata:
   labels:
     app.kubernetes.io/name: ceph-csi
     app.kubernetes.io/instance: rook
-    app.kubernetes.io/version: v1.1.0
+    app.kubernetes.io/version: v1.1.1
   annotations:
-    noa.re/manifest-id: 847f7908e2613166
+    noa.re/manifest-id: 2bbbb179a6ee3abc
 roleRef:
   apiGroup: rbac.authorization.k8s.io
   kind: ClusterRole

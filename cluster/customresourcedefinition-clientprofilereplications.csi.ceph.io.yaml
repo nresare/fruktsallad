@@ -5,11 +5,11 @@ metadata:
   name: clientprofilereplications.csi.ceph.io
   annotations:
     controller-gen.kubebuilder.io/version: v0.17.2
-    noa.re/manifest-id: 3e95aca3d3ea9937
+    noa.re/manifest-id: b096e9924987c76e
   labels:
     app.kubernetes.io/name: ceph-csi
     app.kubernetes.io/instance: rook
-    app.kubernetes.io/version: v1.1.0
+    app.kubernetes.io/version: v1.1.1
 spec:
   group: csi.ceph.io
   names:

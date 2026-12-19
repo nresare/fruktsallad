@@ -9,11 +9,11 @@ metadata:
     storage-backend: ceph
     app.kubernetes.io/name: rook-ceph
     app.kubernetes.io/instance: rook
-    app.kubernetes.io/version: v1.21.4
+    app.kubernetes.io/version: v1.21.5
     app.kubernetes.io/part-of: rook-ceph-operator
     app.kubernetes.io/created-by: helm
   annotations:
-    noa.re/manifest-id: c1ab8e0f4aa321da
+    noa.re/manifest-id: 169f2ded2fdc8287
 rules:
 - apiGroups:
   - ''

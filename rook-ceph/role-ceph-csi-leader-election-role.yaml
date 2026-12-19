@@ -7,9 +7,9 @@ metadata:
   labels:
     app.kubernetes.io/name: ceph-csi
     app.kubernetes.io/instance: rook
-    app.kubernetes.io/version: v1.1.0
+    app.kubernetes.io/version: v1.1.1
   annotations:
-    noa.re/manifest-id: 659f8443f291d77d
+    noa.re/manifest-id: 566c60b41f2f7b85
 rules:
 - apiGroups:
   - ''
