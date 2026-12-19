@@ -10,7 +10,7 @@ metadata:
   name: nats
   namespace: nats
   annotations:
-    noa.re/manifest-id: 28ba06c7970526fd
+    noa.re/manifest-id: 40ae9db80a6bfd85
 spec:
   podManagementPolicy: Parallel
   replicas: 3
@@ -40,7 +40,7 @@ spec:
               fieldPath: metadata.name
         - name: SERVER_NAME
           value: $(POD_NAME)
-        image: nats:2.15.3
+        image: nats:2.15.4
         lifecycle:
           preStop:
             exec:
