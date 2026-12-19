@@ -8,7 +8,7 @@ metadata:
   namespace: web
   annotations:
     hugo: https://github.com/nresare/noa.re
-    noa.re/manifest-id: 82935486b8d0f16b
+    noa.re/manifest-id: c28a6f4a3916de7a
 spec:
   replicas: 2
   selector:
@@ -65,7 +65,7 @@ spec:
         - mountPath: /src
           name: src
       - name: hugo
-        image: floryn90/hugo:0.172.3
+        image: floryn90/hugo:0.172.4
         imagePullPolicy: IfNotPresent
         volumeMounts:
         - mountPath: /src
