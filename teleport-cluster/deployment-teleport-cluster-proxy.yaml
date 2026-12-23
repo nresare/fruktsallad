@@ -8,10 +8,10 @@ metadata:
     app.kubernetes.io/name: teleport-cluster
     app.kubernetes.io/instance: teleport-cluster
     app.kubernetes.io/component: proxy
-    app.kubernetes.io/version: 19.0.3
+    app.kubernetes.io/version: 19.1.0
     teleport.dev/majorVersion: '19'
   annotations:
-    noa.re/manifest-id: bcc2b1e0144da9c0
+    noa.re/manifest-id: 5e73975daf4b9d2c
 spec:
   replicas: 2
   minReadySeconds: 15
@@ -23,12 +23,12 @@ spec:
   template:
     metadata:
       annotations:
-        checksum/config: 249c9503c4df431d905c9800c804d88feb97108ccf8ff2b6e1533df7963cf984
+        checksum/config: d2ab2a739b70756e2e0a144bab6edf4c2ff3160c02c238e3a6412af49fa804ea
       labels:
         app.kubernetes.io/name: teleport-cluster
         app.kubernetes.io/instance: teleport-cluster
         app.kubernetes.io/component: proxy
-        app.kubernetes.io/version: 19.0.3
+        app.kubernetes.io/version: 19.1.0
         teleport.dev/majorVersion: '19'
     spec:
       topologySpreadConstraints:
@@ -68,11 +68,11 @@ spec:
         - wait
         - no-resolve
         - teleport-cluster-auth-v18.teleport-cluster.svc.cluster.local
-        image: public.ecr.aws/gravitational/teleport-distroless:19.0.3
+        image: public.ecr.aws/gravitational/teleport-distroless:19.1.0
         name: wait-auth-update
       containers:
       - name: teleport
-        image: public.ecr.aws/gravitational/teleport-distroless:19.0.3
+        image: public.ecr.aws/gravitational/teleport-distroless:19.1.0
         imagePullPolicy: IfNotPresent
         args:
         - --diag-addr=0.0.0.0:3000
