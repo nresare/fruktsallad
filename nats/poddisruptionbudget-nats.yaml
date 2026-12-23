@@ -6,11 +6,11 @@ metadata:
     app.kubernetes.io/component: nats
     app.kubernetes.io/instance: nats
     app.kubernetes.io/name: nats
-    app.kubernetes.io/version: 2.15.3
+    app.kubernetes.io/version: 2.15.4
   name: nats
   namespace: nats
   annotations:
-    noa.re/manifest-id: 749586647b5b6d71
+    noa.re/manifest-id: ba68d19c9a4b3ebc
 spec:
   maxUnavailable: 1
   selector:

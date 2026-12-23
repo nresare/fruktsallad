@@ -6,11 +6,11 @@ metadata:
     app.kubernetes.io/component: nats
     app.kubernetes.io/instance: nats
     app.kubernetes.io/name: nats
-    app.kubernetes.io/version: 2.15.3
+    app.kubernetes.io/version: 2.15.4
   name: nats
   namespace: nats
   annotations:
-    noa.re/manifest-id: a737737af02977a5
+    noa.re/manifest-id: b6475f23bcc0ffaa
 spec:
   ports:
   - appProtocol: tcp
