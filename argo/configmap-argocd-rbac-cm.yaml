@@ -9,9 +9,9 @@ metadata:
     app.kubernetes.io/instance: argocd
     app.kubernetes.io/component: server
     app.kubernetes.io/part-of: argocd
-    app.kubernetes.io/version: v3.6.6
+    app.kubernetes.io/version: v3.6.7
   annotations:
-    noa.re/manifest-id: 85e54b0a4b36a503
+    noa.re/manifest-id: 3ccffdede0713345
 data:
   policy.csv: ''
   policy.default: ''
