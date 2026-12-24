@@ -5,7 +5,7 @@ metadata:
   name: repo-noa-re
   namespace: reposnake
   annotations:
-    noa.re/manifest-id: 5f75a2ed5d99b943
+    noa.re/manifest-id: 6c0f81b740df3f46
 spec:
   dnsNames:
   - repo.noa.re
@@ -14,5 +14,6 @@ spec:
     kind: ClusterIssuer
   privateKey:
     algorithm: ECDSA
+    size: 384
     rotationPolicy: Always
   secretName: repo-noa-re-tls
