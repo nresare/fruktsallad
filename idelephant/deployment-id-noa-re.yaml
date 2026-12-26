@@ -7,7 +7,7 @@ metadata:
     app: id-noa-re
   namespace: idelephant
   annotations:
-    noa.re/manifest-id: 9f199ad331c426ba
+    noa.re/manifest-id: 779dd705c847d69d
 spec:
   replicas: 1
   selector:
@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
       - name: id-noa-re
-        image: repo.noa.re/idelephant:0.2.3-6d7f3024
+        image: repo.noa.re/idelephant:0.2.3-f395a93b
         imagePullPolicy: IfNotPresent
         args:
         - -c
