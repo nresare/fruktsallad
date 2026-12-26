@@ -5,7 +5,7 @@ metadata:
   name: k8s-noa-re-internal
   namespace: jwksproxy
   annotations:
-    noa.re/manifest-id: 1834edaacab99b13
+    noa.re/manifest-id: 8734942f075e8c37
 spec:
   dnsNames:
   - k8s-noa-re.jwksproxy.svc
@@ -16,7 +16,7 @@ spec:
     group: cert-manager.io
   privateKey:
     algorithm: ECDSA
-    size: 256
+    size: 384
     rotationPolicy: Always
   renewBefore: 360h
   secretName: k8s-noa-re-internal-tls

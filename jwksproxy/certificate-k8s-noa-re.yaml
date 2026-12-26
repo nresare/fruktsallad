@@ -5,7 +5,7 @@ metadata:
   name: k8s-noa-re
   namespace: jwksproxy
   annotations:
-    noa.re/manifest-id: 488b4008f085d8d1
+    noa.re/manifest-id: d66035b9892f6555
 spec:
   dnsNames:
   - k8s.noa.re
@@ -14,5 +14,6 @@ spec:
     kind: ClusterIssuer
   privateKey:
     algorithm: ECDSA
+    size: 384
     rotationPolicy: Always
   secretName: k8s-noa-re-tls
