@@ -10,7 +10,7 @@ metadata:
     app.kubernetes.io/version: 3.7.11
     app.kubernetes.io/component: gateway
   annotations:
-    noa.re/manifest-id: bd7b984864c84292
+    noa.re/manifest-id: 678cae5dbd664b75
 spec:
   replicas: 1
   strategy:
@@ -71,7 +71,7 @@ spec:
         - name: docker-entrypoint-d-override
           mountPath: /docker-entrypoint.d
       - name: exporter
-        image: ghcr.io/jkroepke/access-log-exporter:1.0.5
+        image: ghcr.io/jkroepke/access-log-exporter:1.0.6
         imagePullPolicy: IfNotPresent
         ports:
         - containerPort: 4040
